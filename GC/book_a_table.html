@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book A Table | Golden Chopsticks Noodles Shop</title>
+    <link rel="stylesheet" href="./Assets/CSS/style.css">
+    <link rel="icon" href="./Assets/Images/Logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Finlandica:ital,wght@0,400..700;1,400..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="book_body">
+    <!-- HEADER START -->
+    <header class="header">
+        <h1>Golden Chopsticks</h1>
+        <p>Answer this form to book a table!</p>
+    </header>
+    <!-- HEADER END -->
+    <!-- CONTAINER START -->
+    <div class="container">
+        <!-- FORM START -->
+        <div class="form">
+            <h1>Book a Table <i class="fa-solid fa-book-open"></i></h1>
+            <form action="index.html">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required>
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date" required>
+                <label for="time">Time</label>
+                <input type="time" id="time" name="time" required>
+                <label for="guests">Number of Guests</label>
+                <select id="guests" name="guests" required>
+                    <option value="1">1</option>
+                    <option value="2" selected>2</option>
+                    <option value="3">3</option>
+                    <option value="4+">4+</option>
+                </select>
+                <label for="requests">Special Requests</label>
+                <textarea id="requests" name="requests" rows="3" placeholder="e.g. birthday, window seat..."></textarea>
+            </form>
+        </div>
+        <!-- FORM END -->
+        <!-- MAP START -->
+        <div class="map">
+            <h1>We're In Here <i class="fa-solid fa-map-location-dot"></i></h1>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3455.9835272874393!2d96.16064917674788!3d16.827044977392454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1934fdbe4658d%3A0xa9e44faa55189b4f!2sGolden%20City%20Condominium!5e1!3m2!1sen!2smm!4v1745134422929!5m2!1sen!2smm" width="600" height="450" style="border:0;" allowfullscreen=""  referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <form action="index.html">
+                <button type="submit" id="submit">Reserve Table</button>
+                <button type="reset" id="reset">Clear All</button>
+            </form>
+        </div>
+        <!-- MAP START -->
+    </div>
+    <!-- CONTAINER END -->
+    <!-- SECTION 1 START -->
+    <section>
+        <header class="promo-header">
+            <div class="promo-content">
+                <h1>10% Off Your First Order</h1>
+                <p>
+                    Experience the taste of authentic noodles and more. Order now and save!
+                </p>
+                <a href="learn_more.html" class="learn-btn">Learn More</a>
+            </div>
+        </header>
+    </section>
+    <!-- SECTION 1 END -->
+    <!-- FOOTER START -->
+    <footer>
+        <div class="footer-container">
+            <img src="./Assets/Images/Logo.png" alt="logo">
+            <div class="footer-info">
+                <h3>Golden Chopsticks</h3>
+                <p>Serving traditional Asian noodles with love, every day.</p>
+                <p><span><i class="fa-solid fa-location-dot"></i></span> 123 Noodle Street, Golden City Condominium</p>
+                <p><span><i class="fa-solid fa-phone"></i></span> 09404000455</p>
+                <p><span><i class="fa-solid fa-envelope"></i></span> goldenchopsticks@email.com</p>
+            </div>
+            <div class="footer-hours">
+                <h4>Opening Hours</h4>
+                <p>Mon - Fri: 8am - 10pm</p>
+                <p>Sat - Sun: 9am - 11pm</p>
+            </div>
+            <div class="footer-socials">
+                <h4>Follow Us</h4>
+                <p>
+                    <a href="https://x.com/"><i class="fa-brands fa-twitter"></i></a> | 
+                    <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a> | 
+                    <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a> |
+                    <a href="https://www.youtube.com/"><i class="fa-brands fa-youtube"></i></a>
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&reg; 2025 Golden Chopsticks. All rights reserved.</p>
+        </div>
+    </footer>
+    <!-- FOOTER END -->
+</body>
+</html>
